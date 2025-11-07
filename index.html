@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22><text y=%2214%22 font-size=%2216%22>☀️</text></svg>"
+    />
+    <title>Dark Mode Toggler</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body
+    class="flex items-center justify-center min-h-screen transition-colors duration-300 bg-gray-900 text-white p-4"
+  >
+    <div
+      id="card"
+      class="relative flex flex-col md:flex-row justify-between items-center w-full max-w-[700px] p-6 md:p-8 rounded-2xl border border-white/25 shadow-2xl bg-white/10 backdrop-blur-[25px] transition-all duration-300 overflow-hidden"
+    >
+      <div
+        class="absolute inset-0 bg-gradient-to-br from-white/5 to-white/10 rounded-2xl pointer-events-none"
+      ></div>
+      <div class="relative z-10 flex-1 mb-4 md:mb-0">
+        <h1 class="text-2xl md:text-3xl font-semibold mb-2">
+          Zahid Hossen - Frontend Developer
+        </h1>
+        <p class="text-sm md:text-base">
+          Building modern, responsive websites with
+          <span class="font-semibold">React.js</span> and
+          <span class="font-semibold">Tailwind CSS</span>
+        </p>
+
+        <!-- Social Media LinkedIn -->
+        <div
+          class="mt-10 flex flex-col md:flex-row md:justify-between md:items-center gap-2"
+        >
+          <!-- LinkedIn Button -->
+          <a
+            href="https://www.linkedin.com/in/jahid227mernfullstackdeveloperbd"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-[#0077B5] text-white dark:text-black font-semibold py-2 px-4 rounded-md transition-all duration-300 hover:bg-[#005983] hover:shadow-[0_0_10px_#0077B5] hover:scale-105"
+          >
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <!-- Toggle button -->
+      <div class="relative z-10 flex-shrink-0">
+        <button
+          id="theme-toggle"
+          class="w-16 h-16 rounded-full bg-black backdrop-blur-md shadow-sm grid place-items-center hover:scale-105 hover:shadow-yellow-400/50 transition-all duration-300"
+        >
+          <span class="relative w-8 h-8 grid place-items-center">
+            <span
+              class="icon-sun absolute text-2xl opacity-0 scale-50 -rotate-12 transition-all duration-300"
+              >☀️</span
+            >
+            <span
+              class="icon-moon absolute text-2xl opacity-100 scale-100 rotate-0 transition-all duration-300"
+              >🌙</span
+            >
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
